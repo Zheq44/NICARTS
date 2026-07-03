@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact — N.I.C.A.R.T.S</title>
+    <meta
+      name="description"
+      content="Get in touch with the artist behind N.I.C.A.R.T.S for commissions, inquiries, or collaborations."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <!-- Script will be added at the end of the body -->
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a href="index.html" class="brand">N.i.c.A.r.t.s</a>
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="index.html#gallery">Gallery</a>
+          <a href="index.html#videos">Videos</a>
+          <a href="index.html#about">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="section-block">
+          <div class="section-heading">
+            <p class="eyebrow">Get in Touch</p>
+            <h2>Contact the Artist</h2>
+          </div>
+
+          <div class="contact-form-container">
+            <p class="intro">
+              For commissions, questions, or collaborations, please fill out the form
+              below.
+            </p>
+            <!-- 
+              IMPORTANT: This form needs a service like Formspree or Netlify Forms to actually send emails.
+              Replace "YOUR_FORM_ENDPOINT" with the URL from your chosen service.
+            -->
+            <form
+              id="my-form"
+              class="contact-form"
+              action="https://formspree.io/f/xrewrgqn"
+              method="POST"
+            >
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" required minlength="2" data-fs-field />
+                <span class="form-error" data-fs-error="name"></span>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required data-fs-field />
+                <span class="form-error" data-fs-error="email"></span>
+              </div>
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" required minlength="5" data-fs-field />
+                <span class="form-error" data-fs-error="subject"></span>
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="6" required minlength="10" data-fs-field></textarea>
+                <span class="form-error" data-fs-error="message"></span>
+              </div>
+              <button type="submit" class="btn-submit" data-fs-submit-btn>Send Message</button>
+            </form>
+            <!-- Success Message Container -->
+            <div class="form-feedback" data-fs-success style="display: none;">
+              <h3>Thank You!</h3>
+              <p>
+                Your message has been sent successfully. I'll get back to you shortly.
+              </p>
+            </div>
+            <!-- Form-level error message -->
+            <div class="form-error" data-fs-error></div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="footer-content">
+          <p>&copy; 2026 N.i.c.A.r.t.s. All Rights Reserved.</p>
+          <nav class="social-links" aria-label="Social media">
+            <a href="https://www.instagram.com/nicarts/">Instagram</a>
+            <a href="https://www.facebook.com/nicarts/">Facebook</a>
+            <a href="https://www.tiktok.com/@nicartsnicarts73806?_r=1&_t=ZS-97iinTmxJX2">TikTok</a>
+          </nav>
+        </div>
+      </footer>
+    </div>
+
+    <!-- Formspree Integration -->
+    <script>
+      window.formspree = window.formspree || function () { (formspree.q = formspree.q || []).push(arguments); };
+      formspree('initForm', { formElement: '#my-form', formId: 'xrewrgqn' });
+    </script>
+    <script src="https://unpkg.com/@formspree/ajax@1" defer></script>
+  </body>
+</html>

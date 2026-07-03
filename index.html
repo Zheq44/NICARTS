@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>N.I.C.A.R.T.S — Minimalist Art Portfolio</title>
+    <meta
+      name="description"
+      content="A modern minimalist art portfolio website for hand-drawn artwork and process videos."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a href="index.html" class="brand">N.i.c.A.r.t.s</a>
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="#gallery">Gallery</a>
+          <a href="#videos">Videos</a>
+          <a href="#about">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">Hand-drawn stories, refined into stillness</p>
+            <h1>Minimalist art shaped by texture, memory, and motion.</h1>
+            <p class="intro">
+              Discover a curated collection of expressive line work, layered sketches,
+              and process videos that reveal the quiet rhythm behind each piece.
+            </p>
+          </div>
+          <div class="hero-panel">
+            <div class="hero-card large">
+              <img
+                src="young phiros.jpeg"
+                alt="Hand-drawn illustration with soft light"
+              />
+            </div>
+            <div class="hero-card small">
+              <img
+                src="working with a pencile.jpeg"
+                alt="Artist working with pencil and paper"
+              />
+            </div>
+          </div>
+        </section>
+
+        <section id="gallery" class="section-block">
+          <div class="section-heading">
+            <p class="eyebrow">Featured gallery</p>
+            <h2>Selected pieces</h2>
+          </div>
+          <div class="gallery-grid">
+            <article class="art-card">
+              <img
+                src="wall painting.png"
+                alt="Detailed sketch artwork"
+              />
+              <div class="card-info">
+                <h3>Quiet Line</h3>
+                <p>Graphite and ink composition</p>
+              </div>
+            </article>
+            <article class="art-card tall">
+              <img
+                src="who 1.jpeg"
+                alt="Layered monochrome portrait"
+              />
+              <div class="card-info">
+                <h3>Midnight Study</h3>
+                <p>Charcoal depth with soft gradients</p>
+              </div>
+            </article>
+            <article class="art-card">
+              <img
+                src="one and same thing 1.jpeg"
+                alt="Abstract hand-drawn texture piece"
+              />
+              <div class="card-info">
+                <h3>Echo Form</h3>
+                <p>Ink and wash on paper</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section id="videos" class="section-block">
+          <div class="section-heading">
+            <p class="eyebrow">Process reels</p>
+            <h2>Drawing in motion</h2>
+          </div>
+          <div class="video-grid" id="video-gallery">
+            <article class="video-card" data-video-src="bombshell video.mp4">
+              <div class="video-thumbnail">
+                <img
+                  src="towela 1.jpeg"
+                  alt="Towela thumbnail of sketching process"
+                />
+                <span class="play-badge">▶</span>
+              </div>
+              <div class="card-info">
+                <h3>Layer by Layer</h3>
+                <p>From rough sketch to refined composition</p> 
+              </div>
+            </article>
+            <article class="video-card" data-video-src="young phiros.mp4">
+              <div class="video-thumbnail">
+                <img
+                  src="young phiros.jpeg"
+                  alt="Video thumbnail of ink drawing process"
+                />
+                <span class="play-badge">▶</span>
+              </div>
+              <div class="card-info">
+                <h3>Ink Flow</h3>
+                <p>Gesture and pacing in motion</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section id="about" class="about-panel">
+          <div>
+            <p class="eyebrow">About the Artist</p>
+            <h2>Capturing Faces, Inspired by Walls.</h2>
+          </div>
+          <p>
+            The artist behind Nicarts found their first muse in the raw, expressive art
+            of city walls. This early fascination with public murals evolved into a
+            dedicated practice focused on portraiture. Each piece seeks to capture not
+            just a likeness, but the quiet stories and emotions of the human face,
+            rendered with the same bold spirit and expressive line work found in street
+            art. It's a blend of urban energy and intimate observation.
+          </p>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="footer-content">
+          <p>&copy; 2026 N.i.c.A.r.t.s. All Rights Reserved.</p>
+          <nav class="social-links" aria-label="Social media">
+            <a href="https://www.instagram.com/nicarts/">Instagram</a>
+            <a href="https://www.facebook.com/nicarts/">Facebook</a>
+            <a href="https://www.tiktok.com/@nicartsnicarts73806?_r=1&_t=ZS-97iinTmxJX2">TikTok</a>
+          </nav>
+        </div>
+      </footer>
+
+      <!-- Video Modal -->
+      <div id="video-modal" class="modal">
+        <div class="modal-content">
+          <span class="close-button">&times;</span>
+          <video id="modal-video" width="100%" controls></video>
+        </div>
+      </div>
+
+      <!-- Image Modal -->
+      <div id="image-modal" class="modal">
+        <div class="modal-content">
+          <span class="close-button image-close-button">&times;</span>
+          <img id="modal-image" src="" alt="Enlarged artwork view" />
+        </div>
+      </div>
+
+    </div>
+  </body>
+</html>
